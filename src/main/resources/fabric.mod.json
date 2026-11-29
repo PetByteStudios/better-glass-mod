@@ -28,10 +28,10 @@
 		]
 	},
 	"depends": {
-		"fabricloader": ">=0.19.5",
+		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.4-",
 		"java": ">=25",
-		"fabric-api": ">=0.161.1"
+		"fabric-api": ">=0.167.1"
 	},
 	"suggests": {
 		"continuity": "~3.0",
