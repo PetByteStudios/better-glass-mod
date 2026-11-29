@@ -1,9 +1,11 @@
 package dev.petbyte.betterglass.glasscutter;
 
 import dev.petbyte.betterglass.BetterGlass;
+import net.minecraft.client.core.registries.BuiltInClientRegistries;
 import net.minecraft.client.gui.screens.MenuScreens;
 import net.minecraft.client.gui.screens.inventory.StonecutterScreen;
 import net.minecraft.core.Registry;
+import net.minecraft.core.WritableRegistry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.flag.FeatureFlags;
@@ -18,6 +20,6 @@ public class ModMenus {
             );
 
     public static void RegisterGlasscutterMenu() {
-        MenuScreens.register(GLASSCUTTER_MENU, StonecutterScreen::new);
+        MenuScreens.register((WritableRegistry<MenuScreens.ScreenConstructor<?,?>>) BuiltInClientRegistries.MENU_SCREEN, GLASSCUTTER_MENU, StonecutterScreen::new);
     }
 }

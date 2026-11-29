@@ -17,6 +17,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.*;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
@@ -30,7 +31,7 @@ public class ModBlocks {
     private static BlockBehaviour.Properties glassProperties() {
         return BlockBehaviour.Properties.of()
                 .strength(0.3F)
-                .sound(SoundType.GLASS)
+                .sound(BlockSoundSets.GLASS)
                 .instrument(NoteBlockInstrument.HAT)
                 .noOcclusion()
                 .isValidSpawn(Blocks::never)
@@ -41,7 +42,7 @@ public class ModBlocks {
     private static BlockBehaviour.Properties glassPaneProperties() {
         return BlockBehaviour.Properties.of()
                 .strength(0.3F)
-                .sound(SoundType.GLASS)
+                .sound(BlockSoundSets.GLASS)
                 .instrument(NoteBlockInstrument.HAT)
                 .noOcclusion();
     }
