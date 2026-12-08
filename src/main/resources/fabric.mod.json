@@ -29,13 +29,13 @@
 	},
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.4-",
+		"minecraft": "~26.4",
 		"java": ">=25",
-		"fabric-api": ">=0.167.1"
+		"fabric-api": ">=0.169.2"
 	},
 	"suggests": {
 		"continuity": "~3.0",
-		"jei": "31"
+		"jei": "32"
 	},
 	"custom": {
 		"modmenu": {
